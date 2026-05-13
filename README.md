@@ -16,6 +16,10 @@ Track live NAV, detect overlap across funds, surface concentration risk, visuali
 
 [Features](#-features) · [Tech Stack](#-tech-stack) · [Getting Started](#-getting-started)
 
+<br />
+
+<img src="static/Dashboard-%C2%B7-MutualIQ.png" alt="MutualIQ Dashboard" width="100%" style="border-radius: 12px;" />
+
 </div>
 
 ---
@@ -79,6 +83,33 @@ But "local-only" doesn't mean "feature-poor". MutualIQ ships with a fintech-grad
 
 **Export** your entire portfolio to JSON anytime from Settings → "Export JSON".
 **Reset** everything with one click. No "are you sure we can't keep just a little?" dark patterns.
+
+---
+
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Portfolio</strong><br />
+      <img src="static/Portfolio-%C2%B7-MutualIQ.png" alt="Portfolio — holdings table with live P/L" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Analytics</strong><br />
+      <img src="static/Analytics-%C2%B7-MutualIQ.png" alt="Analytics — sector breakdown, overlap matrix, diversification score" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Compare Funds</strong><br />
+      <img src="static/Compare-Funds-%C2%B7-MutualIQ.png" alt="Compare Funds — sector exposure radar chart" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <strong>AI Chat</strong><br />
+      <img src="static/MutualIQ-%E2%80%94-Mutual-fund-portfolio-intelligence.png" alt="AI Chat — portfolio-aware multi-conversation interface" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
 
